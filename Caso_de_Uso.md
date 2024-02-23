@@ -1,2 +1,3 @@
 ![image](https://github.com/KevenChalesPereira/Trabalho1-Combustivel/assets/69770399/33ac4a33-4179-4adb-aaa4-923cc9feb7a5)
+
 O sistema possui apenas um ator, que possui acesso a todas as funções do sistemas.
