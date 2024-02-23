@@ -1,0 +1,1 @@
+O sistema foi desenvolvido em MVC(_Model, View, Control_) pois, com este tipo de arquitetura temos um controle maior e mais organizado do projeto, separando classes de interfaces e códigos que alteram o sistema.
