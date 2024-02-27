@@ -6,3 +6,5 @@ O sistema possui apenas um ator, que possui acesso a todas as funções do siste
 
 - Calcular combustível
 O usuário informa os valores do combustível para identificar o melhor preço. ([Detalhes](detalhes_caso1))
+- Editar dados
+O usuário poderá informar os dados de consumo de combustível de seu carro. ([Detalhes](detalhes_caso2))
