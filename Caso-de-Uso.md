@@ -4,5 +4,5 @@ O sistema possui apenas um ator, que possui acesso a todas as funções do siste
 
 # Casos de Uso
 
-- Caso 1 Calcular combustível
+- Calcular combustível
 O usuário informa os valores do combustível para identificar o melhor preço. ([Detalhes](detalhes_caso1))
