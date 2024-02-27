@@ -3,4 +3,4 @@ Documentação do projeto desenvolvido em sala de aula; O programa trata de uma 
 Aqui estão os links referentes aos documentos escritos:
 
 - [Arquitetura](Arquitetura)
-- [Caso de uso](Caso_de_Uso)
+- [Caso de uso](Caso de Uso)
