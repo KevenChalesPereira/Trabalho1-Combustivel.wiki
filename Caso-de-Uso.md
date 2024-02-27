@@ -5,8 +5,11 @@ O sistema possui apenas um ator, que possui acesso a todas as funções do siste
 # Casos de Uso
 
 - Calcular combustível
+
 O usuário informa os valores do combustível para identificar o melhor preço. ([Detalhes](Calcular-combustível))
 - Editar dados
+
 O usuário poderá informar os dados de consumo de combustível de seu carro. ([Detalhes](Editar-dados))
 - Sair 
+
 O usuário confirma se deseja sair da aplicação e o programa é encerrado. ([Detalhes](Caso-Sair))
