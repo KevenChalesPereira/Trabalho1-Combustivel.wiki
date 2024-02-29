@@ -10,7 +10,7 @@ O usuário informa os dados de consumo de gasolina e/ou etanol do seu carro e o 
 ## - RF03 Sair 
 O usuário escolhe a opção de sair no menu, o sistema confirma se a ação desejada é valida, no caso verdadeiro encerra o programa.<br>
 [Página detalhada do requisito](RF03)
-## - RF04
+## - RF04 Menu principal
 O sistema deverá possuir um menu com instruções numéricas contendo os requisitos listados acima.<br>
 [Página detalhada do requisito](RF04)
 #  Requisitos não funcionais do sistema
