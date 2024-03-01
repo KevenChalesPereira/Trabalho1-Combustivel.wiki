@@ -47,7 +47,7 @@ Entradas:
 - gas: double, valor de consumo da gasolina.
 - eta: double, valor de consumo de etanol.
 - v_gas: double, valor em R$(reais) da gasolina.
-- v_eta: double, valor em R$(reais) do etanol.
+- v_eta: double, valor em R$(reais) do etanol.<br>
 Retorno:
 - Uma resposta em string que informa qual a melhor opção.
 
