@@ -26,23 +26,23 @@ namespace Trabalho1{
 ## Program
 Classe padrão dos sistemas, responsável pela inicialização do sistema
 ### Métodos
-+Main(args: string[]) : : void
++Main(args: string[]) : : void<br>
 método que inicia o sistema, precede todos outros métodos.
 ## Carro
 Classe que armazena os dados de consumo de um carro.
 ### Métodos
-+editar_dados(gas: double, eta: double) : : void
-método responsável por receber e atualizar os valores de consumo.
++editar_dados(gas: double, eta: double) : : void<br>
+método responsável por receber e atualizar os valores de consumo.<br>
 Entradas: 
 - gas: double, valor de consumo da gasolina.
 - eta: double, valor de consumo de etanol.
 Retorno:
-- este método não possui retorno.
+- Este método não possui retorno.
 ## Calc
 Classe que contem os cálculos feitos pelo sistema.
 ### Métodos
-+calcular(gas: double, eta: double, v_gas: double, v_eta: double) : : string
-Método que recebe os valores e faz a conta do melhor combustível.
++calcular(gas: double, eta: double, v_gas: double, v_eta: double) : : string<br>
+Método que recebe os valores e faz a conta do melhor combustível.<br>
 Entradas:
 - gas: double, valor de consumo da gasolina.
 - eta: double, valor de consumo de etanol.
