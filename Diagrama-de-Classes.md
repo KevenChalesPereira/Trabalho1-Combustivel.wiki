@@ -1,6 +1,6 @@
 ```mermaid
 classDiagram
-note for Carro "propriedades do C#"
+note for Carro "tipo_car, con_eta e con_gas são propriedades do C#"
 namespace Trabalho1{
    
     class Program {
