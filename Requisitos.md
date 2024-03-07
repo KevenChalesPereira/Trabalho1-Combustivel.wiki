@@ -2,7 +2,7 @@ Documento referente as funcionalidades que o sistema possui.
 
 # Requisitos funcionais do sistema
 ## - RF01 - Calcular combustível
-O usuário informa qual o tipo de carro, e o(s) valor(es) da gasolina, em seguida o sistema calcula se existe variação de preço de acordo com o consumo(ou formula padrão de 70% do valor da gasolina) e informa qual combustível é o mais vantajoso para o usuário.<br>
+O usuário informa qual o tipo de carro, e o(s) valor(es) de combustível, em seguida o sistema calcula se existe variação de preço de acordo com o consumo(ou formula padrão de 70% do valor da gasolina) e informa qual combustível é o mais vantajoso para o usuário.<br>
 [Página detalhada do requisito](RF01)
 ## - RF02 - Editar dados
 O usuário informa os dados de consumo de gasolina e/ou etanol do seu carro e o sistema atualiza internamente.<br>
