@@ -5,3 +5,4 @@ Aqui estão os links referentes aos documentos escritos:
 - [Arquitetura](Arquitetura)
 - [Caso de uso](https://github.com/KevenChalesPereira/Trabalho1-Combustivel/wiki/Caso-de-Uso)
 - [Requisitos](Requisitos)
+- [Diagrama de Classe](Diagrama-de-classe)
