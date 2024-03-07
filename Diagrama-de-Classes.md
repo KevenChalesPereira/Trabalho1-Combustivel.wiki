@@ -9,9 +9,9 @@ namespace Trabalho1{
         + Main(args: string[]): void
     }
     class Carro {
-        - tipo_car: string 
-        - con_eta: double
-        - con_gas: double
+        + tipo_car: string 
+        + con_eta: double
+        + con_gas: double
         
         + editar_dados(gas: double, eta: double): void
     }
